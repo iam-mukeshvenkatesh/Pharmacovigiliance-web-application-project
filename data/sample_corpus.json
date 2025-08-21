@@ -1,0 +1,31 @@
+{
+  "patient": {
+    "patient_id_value__v": "...",
+    "gender_value__v": "female",
+    "dob_idate__v": "1990-01-01",
+    "weight_value__v": 60,
+    "weight_unit__v": "kg",
+    "height_value__v": 160,
+    "height_unit__v": "cm"
+  },
+  "products": [
+    {
+      "product_reported__v": "Paracetamol",
+      "drug_role__v": "Suspect",
+      "case_product_dosage__v": [
+        {
+          "dose_number__v": 500,
+          "dose_unit__v": "mg",
+          "firstadmin_idate__v": "2024-06-01"
+        }
+      ]
+    }
+  ],
+  "adverse_events": [
+    {
+      "event_reported__v": "Headache",
+      "event_country__v": "IN",
+      "onset_idate__v": "2024-06-03"
+    }
+  ]
+}
